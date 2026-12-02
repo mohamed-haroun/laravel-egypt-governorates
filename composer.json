@@ -1,0 +1,22 @@
+{
+    "name": "mohamed-haroun/laravel-egypt-governorates",
+    "description": "The 27 Egyptian governorates (Arabic and English) with slugs, a Laravel validation rule and a select-options helper.",
+    "keywords": ["laravel", "egypt", "governorates", "arabic", "validation", "shipping", "checkout"],
+    "license": "MIT",
+    "type": "library",
+    "authors": [{"name": "Mohamed Haroun"}],
+    "require": {
+        "php": "^8.2",
+        "illuminate/contracts": "^11.0|^12.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {"MohamedHaroun\\EgyptGovernorates\\": "src/"}
+    },
+    "autoload-dev": {
+        "psr-4": {"MohamedHaroun\\EgyptGovernorates\\Tests\\": "tests/"}
+    },
+    "minimum-stability": "stable"
+}
