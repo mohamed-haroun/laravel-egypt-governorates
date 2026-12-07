@@ -1,5 +1,7 @@
 # laravel-egypt-governorates
 
+Part of [Arabikit](https://mohamed-haroun.github.io/arabikit/), Arabic-first Laravel packages.
+
 The 27 Egyptian governorates and 396 cities and districts, in Arabic and English, with Arabic-tolerant search, validation rules and a delivery price calculator.
 
 [العربية](#بالعربي) | English
