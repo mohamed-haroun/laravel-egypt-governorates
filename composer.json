@@ -1,22 +1,49 @@
 {
     "name": "mohamed-haroun/laravel-egypt-governorates",
-    "description": "The 27 Egyptian governorates (Arabic and English) with slugs, a Laravel validation rule and a select-options helper.",
-    "keywords": ["laravel", "egypt", "governorates", "arabic", "validation", "shipping", "checkout"],
+    "description": "The 27 Egyptian governorates and 396 cities and districts in Arabic and English, with Arabic-tolerant search, validation rules and a delivery price calculator.",
+    "keywords": [
+        "laravel",
+        "egypt",
+        "governorates",
+        "cities",
+        "arabic",
+        "shipping",
+        "delivery",
+        "checkout",
+        "validation"
+    ],
     "license": "MIT",
     "type": "library",
-    "authors": [{"name": "Mohamed Haroun"}],
+    "authors": [
+        {
+            "name": "Mohamed Haroun"
+        }
+    ],
     "require": {
         "php": "^8.2",
-        "illuminate/contracts": "^11.0|^12.0"
+        "illuminate/contracts": "^11.0|^12.0|^13.0",
+        "illuminate/support": "^11.0|^12.0|^13.0"
     },
     "require-dev": {
-        "phpunit/phpunit": "^11.0"
+        "orchestra/testbench": "^9.0|^10.0|^11.0",
+        "phpunit/phpunit": "^10.5|^11.0"
     },
     "autoload": {
-        "psr-4": {"MohamedHaroun\\EgyptGovernorates\\": "src/"}
+        "psr-4": {
+            "MohamedHaroun\\EgyptGovernorates\\": "src/"
+        }
     },
     "autoload-dev": {
-        "psr-4": {"MohamedHaroun\\EgyptGovernorates\\Tests\\": "tests/"}
+        "psr-4": {
+            "MohamedHaroun\\EgyptGovernorates\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "MohamedHaroun\\EgyptGovernorates\\EgyptGovernoratesServiceProvider"
+            ]
+        }
     },
     "minimum-stability": "stable"
 }
